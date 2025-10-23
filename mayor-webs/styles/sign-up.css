@@ -1,0 +1,136 @@
+*{
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background-image: url(../images/background-pattern-desktop.svg);
+    margin: 0 auto;
+    padding-bottom: 200px;
+}
+.headernav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem 1rem 0rem;
+    border-bottom: rgb(53, 29, 68) 1px solid;
+    padding-bottom: 4rem;
+    border-radius: 10px;
+    margin: auto;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.images-1{
+    height: 40px;
+    width: 40px;
+    margin: none;
+    align-items: center;
+}
+.navdesign{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+.navdesign li{
+    align-self: center;
+}
+.A{
+    text-decoration: none;
+    color: white;
+}
+.signup{
+    padding: 10px 15px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background-color: rgb(219, 131, 14);
+    display: flex;
+    text-decoration: none;
+    color: white;
+}
+@media (max-width: 768px) {
+    .navdesign{
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+}
+.signup-box{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 60%;
+    justify-self: center;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 50px 50px;
+    margin-top: 50px;
+}
+.box1{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.box1 img{
+    width: 50px;
+    height: 50px;
+}
+.box1 h1 p{
+    color: #32113E;
+}
+.box1 h1{
+    font-size: 70px;
+    color: #32113E;
+}
+.box1 p{
+    font-size: 20px;
+}
+.box2, input{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px;
+    justify-content: space-between;
+    border: 1px gray;
+    border-radius: 10px;
+    height: auto;
+    margin-bottom: 10px;
+}
+.box2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    background-color: #32113E;
+    padding: 40px 0px 40px 0px;
+}
+.box2-head{
+    font-size: 70px;
+    font-weight: 900;
+    color: white;
+    margin: none;
+}
+button{
+    padding: 15px;
+    display: block;
+    border-radius: 10px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: #9e51b9;
+    color: white;
+    transition: 0.6s ease-in-out;
+    width: 100%;
+}
+button:hover{
+    color: #32113E;
+    background-color: white;
+}
+strong{
+    margin: 20px 20px;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+    font-weight: 800;
+}

@@ -1,0 +1,149 @@
+*{
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    background-color: #32113E;
+    color: white;
+    box-sizing: border-box;
+    padding: 0px 20px;
+}
+.headernav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem 1rem 0rem;
+    border-bottom: rgb(53, 29, 68) 1px solid;
+    padding-bottom: 4rem;
+    border-radius: 10px;
+    margin: auto;
+    width: 100%;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+@media (max-width: 768px) {
+    .navdesign{
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+}
+.images-1{
+    height: 40px;
+    width: 40px;
+    margin: none;
+    align-items: center;
+}
+.navdesign{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+.navdesign li{
+    align-self: center;
+}
+.A{
+    text-decoration: none;
+    color: white;
+}
+.signup{
+    padding: 10px 15px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background-color: rgb(219, 131, 14);
+    display: flex;
+    text-decoration: none;
+    color: white;
+}
+.upper h1{
+    font-size: 3rem;
+    font-weight: 800;
+}
+.upper span{
+    font-size: 1.5rem;
+    width: 30%;
+    margin: none;
+}
+.middle-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 70px;
+    max-width: 1200px;
+}
+.middle1 p{
+    max-width: 50%;
+}
+.middle1, .middle2{
+    flex: 1;
+}
+.middle2 img{
+    display: block;
+    width: 150px;
+    height: 200px;
+    border-radius: 50%;
+}
+@media(max-width: 768px) {
+    .middle-1{
+        flex-direction: column;
+    }
+    .middle1, .middle2{
+        width: 100%;
+    }
+    .middle1 p{
+        width: 50%;
+    }
+}
+.middle-2{
+    margin-top: 70px;
+}
+
+.text-body{
+    display: flex;
+    flex-direction: row;
+}
+.text-body1{
+    border-right: 1px solid gray;
+    margin-left: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.text-body1 p{
+    width: 50%;
+}
+.middle-3{
+    margin-top: 70px;
+}
+.middle-main{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.middle3{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    background-color: blueviolet;
+    margin-left: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+.middle3 p{
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .middle-main{
+        flex-direction: column;
+    }
+}
+.footer{
+    margin-top: 70px;
+    padding: 1rem;
+}
+.footer p{
+    font-size: 1.5rem;
+    font-weight: 900;
+}
